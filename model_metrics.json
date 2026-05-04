@@ -1,0 +1,75 @@
+{
+  "auc_roc": 0.9657,
+  "avg_precision": 0.8357,
+  "accuracy": 0.9295,
+  "fraud_rate_train": 0.15,
+  "features": [
+    "age",
+    "income",
+    "policy_years",
+    "num_prev_claims",
+    "claim_amount",
+    "vehicle_age",
+    "accident_hour",
+    "num_witnesses",
+    "police_report",
+    "injury_claimed",
+    "coverage_type",
+    "accident_type",
+    "vehicle_type",
+    "marital_status",
+    "education",
+    "claim_per_year",
+    "high_claim",
+    "late_night_accident",
+    "no_evidence",
+    "repeat_claimant"
+  ],
+  "cat_cols": [
+    "coverage_type",
+    "accident_type",
+    "vehicle_type",
+    "marital_status",
+    "education"
+  ],
+  "feature_importance": {
+    "age": 0.03005,
+    "income": 0.03725,
+    "policy_years": 0.03628,
+    "num_prev_claims": 0.02036,
+    "claim_amount": 0.07113,
+    "vehicle_age": 0.02609,
+    "accident_hour": 0.0911,
+    "num_witnesses": 0.12949,
+    "police_report": 0.19405,
+    "injury_claimed": 0.01802,
+    "coverage_type": 0.00862,
+    "accident_type": 0.05355,
+    "vehicle_type": 0.0212,
+    "marital_status": 0.00971,
+    "education": 0.01137,
+    "claim_per_year": 0.04555,
+    "high_claim": 0.02257,
+    "late_night_accident": 0.0778,
+    "no_evidence": 0.08431,
+    "repeat_claimant": 0.01151
+  },
+  "cv_results": {
+    "Logistic Regression": {
+      "mean": 0.9293,
+      "std": 0.0027
+    },
+    "Random Forest": {
+      "mean": 0.9994,
+      "std": 0.0002
+    },
+    "Gradient Boosting": {
+      "mean": 0.9778,
+      "std": 0.0017
+    },
+    "RF Balanced": {
+      "mean": 0.9994,
+      "std": 0.0002
+    }
+  }
+}
